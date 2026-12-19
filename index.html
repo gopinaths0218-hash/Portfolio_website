@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b09" />
+  <meta name="description" content="Gopinath S — AI & Data Science student, developer and innovator." />
+  <title>Gopinath S | AI & Data Science</title>
+  <style>
+    :root{--bg:#080b09;--panel:#101712;--panel2:#0d130f;--green:#a3ff12;--green2:#65d900;--text:#eff7ee;--muted:#9ba99d;--line:rgba(163,255,18,.17);--shadow:0 18px 60px rgba(0,0,0,.35)}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 75% 0%,rgba(94,180,0,.11),transparent 35%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,11,9,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:850;letter-spacing:-1px;font-size:1.3rem}.logo span{color:var(--green)}
+    .navlinks{display:flex;gap:23px;align-items:center}.navlinks a{font-size:.88rem;color:var(--muted);transition:.2s}.navlinks a:hover{color:var(--green)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--green);padding:8px 11px;border-radius:9px;font-size:1.1rem}
+    section{padding:88px 0;scroll-margin-top:70px}.hero{min-height:calc(100vh - 72px);display:flex;align-items:center;padding:70px 0 90px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:.78rem;font-weight:750;letter-spacing:2px;text-transform:uppercase}
+    .dot{width:8px;height:8px;background:var(--green);border-radius:50%;box-shadow:0 0 15px var(--green)}
+    h1{font-size:clamp(3.1rem,8vw,6.4rem);line-height:1.02;letter-spacing:-5px;margin:22px 0 16px;font-weight:850}
+    h1 span,.accent{color:var(--green)}.hero p{max-width:650px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;font-weight:750;border:1px solid var(--green);transition:.2s;cursor:pointer}
+    .primary{background:var(--green);color:#081006}.primary:hover{background:#c0ff55;transform:translateY(-2px)}.secondary{color:var(--green);background:transparent}.secondary:hover{background:rgba(163,255,18,.08);transform:translateY(-2px)}
+    .hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:48px;color:var(--muted);font-size:.88rem}.hero-meta b{color:var(--text);display:block;font-size:1.05rem}
+    .section-head{margin-bottom:34px}.section-head h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-1.5px;margin:9px 0}.section-head p{color:var(--muted);max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{background:linear-gradient(145deg,rgba(18,27,20,.96),rgba(12,17,13,.96));border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:.25s}.card:hover{border-color:rgba(163,255,18,.48);transform:translateY(-4px)}
+    .card h3{font-size:1.12rem;margin-bottom:9px}.card p{color:var(--muted);font-size:.94rem}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.taglist{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{font-size:.78rem;color:var(--green);border:1px solid var(--line);background:rgba(163,255,18,.05);padding:6px 10px;border-radius:30px}
+    .info-line{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.9rem}.info-line span:first-child{color:var(--muted)}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.project-num{color:var(--green);font-size:.8rem;font-weight:800;letter-spacing:1px}
+    .project-links{display:flex;gap:15px;margin-top:18px;color:var(--green);font-size:.86rem;font-weight:700}.project-links a:hover{text-decoration:underline}
+    .timeline{border-left:1px solid var(--line);margin-left:8px;padding-left:24px}.timeline-item{position:relative;padding:0 0 25px}.timeline-item:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--green);left:-30px;top:8px;box-shadow:0 0 12px var(--green)}
+    .timeline-item small{color:var(--green);font-weight:700;letter-spacing:1px}.timeline-item p{color:var(--muted);font-size:.92rem}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}.contact-item{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08)}.contact-item small{display:block;color:var(--muted)}.contact-item a{color:var(--green);overflow-wrap:anywhere}
+    form{display:grid;gap:12px}input,textarea{width:100%;padding:13px 14px;border-radius:9px;border:1px solid var(--line);background:#090f0b;color:var(--text);font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--green)}textarea{min-height:125px;resize:vertical}
+    footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}.reveal{opacity:0;transform:translateY(18px);transition:.65s}.reveal.show{opacity:1;transform:none}
+    .notice{font-size:.78rem;color:#849286;margin-top:10px}.skillbar{height:5px;background:#202a21;border-radius:8px;margin-top:12px;overflow:hidden}.skillbar i{display:block;height:100%;width:var(--w);background:var(--green);border-radius:8px}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 5%;background:#0b100c;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}section{padding:68px 0}.hero{min-height:calc(90vh - 72px)}h1{letter-spacing:-2.5px}.grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-meta{gap:17px}.card{padding:20px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="logo" href="#home">GOPINATH<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+  </div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow"><i class="dot"></i> Student • Developer • Innovator</div>
+  <h1>Hi, I'm<br><span>Gopinath S.</span></h1>
+  <h2 style="font-size:clamp(1.15rem,3vw,1.8rem);font-weight:650">AI &amp; Data Science Student</h2>
+  <p style="margin-top:14px">I’m an enthusiastic student exploring artificial intelligence, data science and software development. I enjoy turning ideas into practical projects and learning by building.</p>
+  <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+  <div class="hero-meta"><div><b>AI &amp; DS</b>Academic focus</div><div><b>Project-driven</b>Learning approach</div><div><b>Always learning</b>Growth mindset</div></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">01 / About</div><h2>A little about <span class="accent">me.</span></h2><p>Curious about technology, motivated by problem-solving, and interested in creating useful digital experiences.</p></div>
+  <div class="about-grid">
+    <article class="card reveal"><h3>My journey</h3><p>I’m pursuing B.Tech in Artificial Intelligence and Data Science at KPR College of Engineering and Technology, Coimbatore. I’m building my foundation in programming and exploring how AI can solve real-world problems. I value clear learning, teamwork and hands-on experimentation.</p><div class="taglist"><span class="tag">AI &amp; Data Science</span><span class="tag">Problem Solving</span><span class="tag">Creative Thinking</span><span class="tag">Teamwork</span></div></article>
+    <article class="card reveal"><h3>Education</h3><div class="info-line"><span>Degree</span><b>B.Tech</b></div><div class="info-line"><span>Specialization</span><b>AI &amp; Data Science</b></div><div class="info-line"><span>Institution</span><b>KPR College of Engineering</b></div><div class="info-line"><span>Location</span><b>Coimbatore, Tamil Nadu</b></div></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">02 / Skills</div><h2>Tools I’m <span class="accent">learning.</span></h2><p>My current learning toolkit. Skill levels are intentionally not rated so I can keep improving without overstating proficiency.</p></div>
+  <div class="grid">
+    <article class="card reveal"><h3>Programming</h3><div class="taglist"><span class="tag">C</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java — learning</span></div></article>
+    <article class="card reveal"><h3>Web development</h3><div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Streamlit</span></div></article>
+    <article class="card reveal"><h3>AI &amp; Data</h3><div class="taglist"><span class="tag">Artificial Intelligence</span><span class="tag">Machine Learning — exploring</span><span class="tag">Data Science</span><span class="tag">SQL</span></div></article>
+    <article class="card reveal"><h3>Professional skills</h3><div class="taglist"><span class="tag">Problem Solving</span><span class="tag">Creative Thinking</span><span class="tag">Team Collaboration</span><span class="tag">Presentation</span></div></article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">03 / Projects</div><h2>Ideas into <span class="accent">action.</span></h2><p>A selection of academic and hackathon projects. Add your live demo and repository links when published.</p></div>
+  <div class="grid">
+    <article class="card reveal"><div class="project-top"><span class="project-num">PROJECT 01</span><span class="tag">AI / Web</span></div><h3>MuseCraft AI</h3><p>An AI-powered creative content platform concept designed to help users generate stories, scripts and social media content from their ideas.</p><div class="project-links"><a href="#contact">Project details ↗</a></div></article>
+    <article class="card reveal"><div class="project-top"><span class="project-num">PROJECT 02</span><span class="tag">AI / Streamlit</span></div><h3>SmartCanteen AI</h3><p>A smart canteen queue prediction concept that estimates waiting time using queue size, number of counters and food preparation delay.</p><div class="project-links"><a href="#contact">Project details ↗</a></div></article>
+    <article class="card reveal"><div class="project-top"><span class="project-num">PROJECT 03</span><span class="tag">Electronics / IoT</span></div><h3>Elderly Night Safety System</h3><p>A low-cost night-time safety prototype designed to help reduce trips and falls among elderly people by detecting movement in dark areas and automatically switching on LED lights.</p><div class="project-links"><a href="#contact">Project details ↗</a></div></article>
+    <article class="card reveal"><div class="project-top"><span class="project-num">PROJECT 04</span><span class="tag">Web / Social Impact</span></div><h3>LIFEBridge AI</h3><p>A web-based project concept focused on using AI-enabled digital experiences to support people and connect them with useful information.</p><div class="project-links"><a href="#contact">Project details ↗</a></div></article>
+    <article class="card reveal"><div class="project-top"><span class="project-num">PROJECT 05</span><span class="tag">Innovation</span></div><h3>ProofPath AI</h3><p>An AI-powered career development platform concept intended to help learners plan skill development and demonstrate their progress.</p><div class="project-links"><a href="#contact">Project details ↗</a></div></article>
+  </div>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">04 / Certificates</div><h2>Learning in <span class="accent">progress.</span></h2><p>Use this section to display verified certificates and course completion credentials.</p></div>
+  <div class="grid">
+    <article class="card reveal"><h3>Introduction to SQL</h3><p>Course learning focused on database fundamentals and querying data.</p><p class="notice">Add certificate image or verification URL.</p></article>
+    <article class="card reveal"><h3>Coding for Data</h3><p>Introductory learning in coding concepts used for working with data.</p><p class="notice">Add certificate image or verification URL.</p></article>
+    <article class="card reveal"><h3>Additional learning</h3><p>Add your Python, AI, web development and other course certificates here as you complete them.</p><p class="notice">Replace this card with your next certificate.</p></article>
+  </div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">05 / Achievements</div><h2>Milestones &amp; <span class="accent">growth.</span></h2><p>Experiences that reflect curiosity, initiative and continuous learning.</p></div>
+  <div class="card reveal"><div class="timeline">
+    <div class="timeline-item"><small>HACKATHON PROJECT</small><h3>SmartCanteen AI</h3><p>Developed an AI-based canteen queue prediction concept for an innovation challenge.</p></div>
+    <div class="timeline-item"><small>HARDWARE PROTOTYPING</small><h3>Elderly Night Safety System</h3><p>Worked on a low-cost Arduino, PIR sensor and LED-based prototype to improve visibility at night.</p></div>
+    <div class="timeline-item"><small>CONTINUOUS LEARNING</small><h3>Programming &amp; data foundations</h3><p>Practising C programming, SQL and web development while building project experience.</p></div>
+  </div></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">06 / Contact</div><h2>Let’s build something <span class="accent">good.</span></h2><p>Have an idea, collaboration or opportunity? Feel free to connect.</p></div>
+  <div class="contact-grid">
+    <div class="card reveal"><h3>Connect with me</h3>
+      <div class="contact-item"><small>Email</small><a id="emailLink" href="mailto:your.email@example.com">Add your email address</a></div>
+      <div class="contact-item"><small>GitHub</small><a id="githubLink" href="https://github.com/" target="_blank" rel="noopener">Add your GitHub profile</a></div>
+      <div class="contact-item"><small>LinkedIn</small><a id="linkedinLink" href="https://www.linkedin.com/" target="_blank" rel="noopener">Add your LinkedIn profile</a></div>
+      <p class="notice">Update these three links in the JavaScript section at the bottom of this file.</p>
+    </div>
+    <div class="card reveal"><h3>Send a message</h3><form id="contactForm"><input id="senderName" placeholder="Your name" required /><input id="senderEmail" type="email" placeholder="Your email" required /><textarea id="message" placeholder="Write your message..." required></textarea><button class="btn primary" type="submit">Open email app ↗</button><p class="notice" id="formStatus">This form opens your email app; it does not store or send messages through a server.</p></form></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Gopinath S. Built with curiosity and code. <span class="accent">✳</span></div></footer>
+<script>
+  // EDIT THESE THREE VALUES WITH YOUR REAL CONTACT DETAILS.
+  const PROFILE = {
+    email: "your.email@example.com",
+    github: "https://github.com/your-username",
+    linkedin: "https://www.linkedin.com/in/your-username/"
+  };
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const emailLink = document.getElementById("emailLink");
+  emailLink.href = "mailto:" + PROFILE.email;
+  emailLink.textContent = PROFILE.email === "your.email@example.com" ? "Add your email address" : PROFILE.email;
+  const githubLink = document.getElementById("githubLink");
+  githubLink.href = PROFILE.github; githubLink.textContent = PROFILE.github.includes("your-username") ? "Add your GitHub profile" : PROFILE.github;
+  const linkedinLink = document.getElementById("linkedinLink");
+  linkedinLink.href = PROFILE.linkedin; linkedinLink.textContent = PROFILE.linkedin.includes("your-username") ? "Add your LinkedIn profile" : PROFILE.linkedin;
+  const menuBtn = document.getElementById("menuBtn"), nav = document.getElementById("navlinks");
+  menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"✕":"☰";});
+  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";}));
+  const observer = new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target);}}),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+  document.getElementById("contactForm").addEventListener("submit",e=>{
+    e.preventDefault();
+    const name=document.getElementById("senderName").value.trim();
+    const from=document.getElementById("senderEmail").value.trim();
+    const msg=document.getElementById("message").value.trim();
+    if(PROFILE.email==="your.email@example.com"){document.getElementById("formStatus").textContent="Please add your real email in PROFILE before using this form.";return;}
+    const subject=encodeURIComponent("Portfolio contact from "+name);
+    const body=encodeURIComponent("Name: "+name+"\nEmail: "+from+"\n\n"+msg);
+    window.location.href="mailto:"+PROFILE.email+"?subject="+subject+"&body="+body;
+  });
+</script>
+</body>
+</html>
