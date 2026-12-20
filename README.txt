@@ -1,0 +1,1 @@
+The live page has a browser-based certificate picker. Files selected there are shown for the current browser session only. Permanent public certificate uploads require cloud storage integration.
