@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> PORTFOLIO<span class="dot">.</span></a>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="outline-btn" id="editToggle">Edit portfolio</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient" data-field="name">Your Name</span><br><span class="muted">I build things for the web.</span></h1>
+        <p class="hero-desc" data-field="tagline">A curious learner, creative problem-solver, and aspiring developer. Welcome to my personal portfolio.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#projects">Explore my work <span>↗</span></a><a class="text-link" href="#contact">Get in touch</a></div>
+        <div class="social-row"><a data-link="github" href="#" target="_blank" rel="noreferrer">GitHub ↗</a><a data-link="linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn ↗</a><a data-link="instagram" href="#" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-image" id="profileImage"><span>YN</span></div>
+          <div class="profile-caption"><span class="status-dot"></span> Learning · Building · Growing</div>
+        </div>
+        <div class="floating-chip chip-top">✧ Creative thinking</div><div class="floating-chip chip-bottom">⌘ Always learning</div>
+      </div>
+      <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / ABOUT ME</div>
+      <div class="section-heading"><h2>A little about <span class="gradient">me.</span></h2><p class="section-intro" data-field="about">I'm passionate about technology and enjoy turning ideas into useful projects. I believe in learning by doing, improving every day, and creating work that makes a difference.</p></div>
+      <div class="about-grid">
+        <div class="about-panel"><span class="panel-icon">◎</span><h3>My journey</h3><p data-field="journey">I am building my knowledge through coursework, hands-on projects, and continuous exploration of new tools and technologies.</p></div>
+        <div class="about-panel"><span class="panel-icon">⌁</span><h3>What I enjoy</h3><p data-field="interests">Web development, programming, electronics, creative problem-solving, and experimenting with new ideas.</p></div>
+        <div class="about-panel"><span class="panel-icon">✧</span><h3>My goal</h3><p data-field="goal">To grow as a developer, collaborate with inspiring people, and build practical solutions that help others.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-kicker">02 / WHAT I DO</div>
+      <div class="section-heading"><h2>Skills & <span class="gradient">tools.</span></h2><p class="section-intro">Technologies and skills I'm learning and using.</p></div>
+      <div class="skill-list" id="skillList"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="section-heading heading-with-action"><div><h2>Featured <span class="gradient">projects.</span></h2><p class="section-intro">A collection of things I've designed, built, and explored.</p></div><button class="small-add edit-only" id="addProject">＋ Add project</button></div>
+      <div class="project-grid" id="projectGrid"></div>
+      <p class="empty-note" id="projectEmpty">Your projects will appear here. Turn on Edit portfolio to add your first project.</p>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="section-kicker">04 / MILESTONES</div>
+      <div class="section-heading heading-with-action"><div><h2>Certificates & <span class="gradient">achievements.</span></h2><p class="section-intro">Courses, certifications, workshops, and accomplishments.</p></div><button class="small-add edit-only" id="addCertificate">＋ Add certificate</button></div>
+      <div class="certificate-grid" id="certificateGrid"></div>
+      <p class="empty-note" id="certificateEmpty">Your certificates will appear here. Add a PDF or image in Edit mode.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-kicker">05 / LET'S CONNECT</div>
+      <div class="contact-card"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something<br><span class="gradient">great together.</span></h2><p class="section-intro" data-field="contactText">I'm open to learning opportunities, collaborations, and interesting conversations.</p></div><div class="contact-details"><a id="emailLink" href="mailto:yourmail@example.com">yourmail@example.com ↗</a><p data-field="location">Coimbatore, Tamil Nadu, India</p><a class="primary-btn" id="contactButton" href="mailto:yourmail@example.com">Say hello <span>↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">✦ PORTFOLIO<span class="dot">.</span></a><span>Designed with purpose. © <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="edit-banner" id="editBanner"><span><strong>Edit mode is on.</strong> Update text, add your work, and save your portfolio.</span><div><button id="profileUploadBtn">Upload photo</button><button id="saveBtn" class="save-btn">Save changes</button></div></div>
+  <input type="file" id="profileUpload" accept="image/*" hidden />
+  <input type="file" id="assetUpload" accept="image/*,.pdf" hidden />
+
+  <dialog id="itemDialog">
+    <form method="dialog" id="itemForm">
+      <div class="dialog-head"><div><p class="eyebrow">PORTFOLIO EDITOR</p><h3 id="dialogTitle">Add item</h3></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div>
+      <label>Title<input id="itemTitle" required maxlength="90" placeholder="Project or certificate name"></label>
+      <label>Description<textarea id="itemDescription" rows="3" maxlength="500" placeholder="What is it about?"></textarea></label>
+      <label>Link (optional)<input id="itemLink" type="url" placeholder="https://..."></label>
+      <label>Upload file (image or PDF)<input id="itemFile" type="file" accept="image/*,.pdf"></label>
+      <p class="file-hint">Files are stored in this browser. Keep files reasonably small (under 2 MB).</p>
+      <div class="dialog-actions"><button class="outline-btn" value="cancel">Cancel</button><button class="primary-btn" id="itemSubmit" value="default">Add item ↗</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
